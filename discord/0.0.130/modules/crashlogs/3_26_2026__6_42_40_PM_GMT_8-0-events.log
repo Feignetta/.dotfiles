@@ -1,0 +1,144 @@
+3/26/2026, 6:42:40 PM GMT+8 0: 
+
+----------------------------------------------
+3/26/2026, 6:42:40 PM GMT+8 1: Discord starting: {"releaseChannel":"stable","version":"0.0.130"}, modulepath: /home/feign/.config/discord/0.0.130/modules
+3/26/2026, 6:42:40 PM GMT+8 2: ✅ webContents.created web1 ""
+3/26/2026, 6:42:40 PM GMT+8 3: ✅ window.created win1 "discord"
+3/26/2026, 6:42:40 PM GMT+8 4: ✅ webContents.did-finish-load web1
+3/26/2026, 6:42:50 PM GMT+8 5: ✅ webContents.created web2 ""
+3/26/2026, 6:42:50 PM GMT+8 6: ✅ window.created win2 "Discord"
+3/26/2026, 6:42:51 PM GMT+8 7: ✅ webContents.did-finish-load web2
+3/26/2026, 6:42:52 PM GMT+8 8: window.close win1
+3/26/2026, 6:42:52 PM GMT+8 9: webContents.destroyed web1
+3/26/2026, 6:42:52 PM GMT+8 10: window.closed win1
+3/26/2026, 7:07:04 PM GMT+8 11: before-quit
+3/26/2026, 7:07:04 PM GMT+8 12: window.close win2
+3/26/2026, 7:07:04 PM GMT+8 13: ❌ child-process-gone {
+  type: 'Utility',
+  reason: 'killed',
+  exitCode: 15,
+  serviceName: 'audio.mojom.AudioService',
+  name: 'Audio Service'
+}
+3/26/2026, 7:07:04 PM GMT+8 14: ❌ child-process-gone {
+  type: 'Utility',
+  reason: 'killed',
+  exitCode: 15,
+  serviceName: 'network.mojom.NetworkService',
+  name: 'Network Service'
+}
+3/26/2026, 7:24:28 PM GMT+8 0: 
+
+----------------------------------------------
+3/26/2026, 7:24:28 PM GMT+8 1: Discord starting: {"releaseChannel":"stable","version":"0.0.130"}, modulepath: /home/feign/.config/discord/0.0.130/modules
+3/26/2026, 7:24:28 PM GMT+8 2: ✅ webContents.created web1 ""
+3/26/2026, 7:24:28 PM GMT+8 3: ✅ window.created win1 "discord"
+3/26/2026, 7:24:28 PM GMT+8 4: ✅ webContents.did-finish-load web1
+3/26/2026, 7:24:28 PM GMT+8 5: ✅ webContents.created web2 ""
+3/26/2026, 7:24:28 PM GMT+8 6: ✅ window.created win2 "Discord"
+3/26/2026, 7:24:29 PM GMT+8 7: ✅ webContents.did-finish-load web2
+3/26/2026, 7:24:29 PM GMT+8 8: window.close win1
+3/26/2026, 7:24:29 PM GMT+8 9: webContents.destroyed web1
+3/26/2026, 7:24:29 PM GMT+8 10: window.closed win1
+3/26/2026, 7:51:43 PM GMT+8 11: before-quit
+3/26/2026, 7:51:43 PM GMT+8 12: window.close win2
+3/26/2026, 7:51:43 PM GMT+8 13: ❌ child-process-gone {
+  type: 'Utility',
+  reason: 'killed',
+  exitCode: 15,
+  serviceName: 'audio.mojom.AudioService',
+  name: 'Audio Service'
+}
+3/26/2026, 7:51:43 PM GMT+8 14: ❌ child-process-gone {
+  type: 'Utility',
+  reason: 'killed',
+  exitCode: 15,
+  serviceName: 'network.mojom.NetworkService',
+  name: 'Network Service'
+}
+3/27/2026, 2:16:08 PM GMT+8 0: 
+
+----------------------------------------------
+3/27/2026, 2:16:08 PM GMT+8 1: Discord starting: {"releaseChannel":"stable","version":"0.0.130"}, modulepath: /home/feign/.config/discord/0.0.130/modules
+3/27/2026, 2:16:08 PM GMT+8 2: ✅ webContents.created web1 ""
+3/27/2026, 2:16:08 PM GMT+8 3: ✅ window.created win1 "discord"
+3/27/2026, 2:16:08 PM GMT+8 4: ✅ webContents.did-finish-load web1
+3/27/2026, 2:16:08 PM GMT+8 5: ✅ webContents.created web2 ""
+3/27/2026, 2:16:08 PM GMT+8 6: ✅ window.created win2 "Discord"
+3/27/2026, 2:16:10 PM GMT+8 7: ✅ webContents.did-finish-load web2
+3/27/2026, 2:16:10 PM GMT+8 8: window.close win1
+3/27/2026, 2:16:10 PM GMT+8 9: webContents.destroyed web1
+3/27/2026, 2:16:10 PM GMT+8 10: window.closed win1
+3/27/2026, 2:16:33 PM GMT+8 0: 
+
+----------------------------------------------
+3/27/2026, 2:16:33 PM GMT+8 1: Discord starting: {"releaseChannel":"stable","version":"0.0.130"}, modulepath: /home/feign/.config/discord/0.0.130/modules
+3/27/2026, 2:36:46 PM GMT+8 0: 
+
+----------------------------------------------
+3/27/2026, 2:36:46 PM GMT+8 1: Discord starting: {"releaseChannel":"stable","version":"0.0.130"}, modulepath: /home/feign/.config/discord/0.0.130/modules
+3/27/2026, 8:27:58 PM GMT+8 11: before-quit
+3/27/2026, 8:27:58 PM GMT+8 12: window.close win2
+3/27/2026, 8:27:58 PM GMT+8 13: ❌ child-process-gone {
+  type: 'Utility',
+  reason: 'killed',
+  exitCode: 15,
+  serviceName: 'audio.mojom.AudioService',
+  name: 'Audio Service'
+}
+3/27/2026, 8:27:58 PM GMT+8 14: ❌ child-process-gone {
+  type: 'Utility',
+  reason: 'killed',
+  exitCode: 15,
+  serviceName: 'network.mojom.NetworkService',
+  name: 'Network Service'
+}
+3/27/2026, 9:04:23 PM GMT+8 0: 
+
+----------------------------------------------
+3/27/2026, 9:04:23 PM GMT+8 1: Discord starting: {"releaseChannel":"stable","version":"0.0.130"}, modulepath: /home/feign/.config/discord/0.0.130/modules
+3/27/2026, 9:04:23 PM GMT+8 2: ✅ webContents.created web1 ""
+3/27/2026, 9:04:23 PM GMT+8 3: ✅ window.created win1 "discord"
+3/27/2026, 9:04:23 PM GMT+8 4: ✅ webContents.did-finish-load web1
+3/27/2026, 9:04:23 PM GMT+8 5: ✅ webContents.created web2 ""
+3/27/2026, 9:04:23 PM GMT+8 6: ✅ window.created win2 "Discord"
+3/27/2026, 9:04:24 PM GMT+8 7: ✅ webContents.did-finish-load web2
+3/27/2026, 9:04:25 PM GMT+8 8: window.close win1
+3/27/2026, 9:04:25 PM GMT+8 9: webContents.destroyed web1
+3/27/2026, 9:04:25 PM GMT+8 10: window.closed win1
+3/27/2026, 9:04:34 PM GMT+8 11: window.close win2
+3/27/2026, 9:04:36 PM GMT+8 0: 
+
+----------------------------------------------
+3/27/2026, 9:04:36 PM GMT+8 1: Discord starting: {"releaseChannel":"stable","version":"0.0.130"}, modulepath: /home/feign/.config/discord/0.0.130/modules
+3/27/2026, 9:05:03 PM GMT+8 12: before-quit
+3/27/2026, 9:05:03 PM GMT+8 13: window.close win2
+3/27/2026, 9:05:03 PM GMT+8 14: ❌ child-process-gone {
+  type: 'Utility',
+  reason: 'killed',
+  exitCode: 15,
+  serviceName: 'network.mojom.NetworkService',
+  name: 'Network Service'
+}
+3/27/2026, 9:05:03 PM GMT+8 15: ❌ child-process-gone {
+  type: 'Utility',
+  reason: 'killed',
+  exitCode: 15,
+  serviceName: 'audio.mojom.AudioService',
+  name: 'Audio Service'
+}
+3/27/2026, 9:05:03 PM GMT+8 16: ❌ render-process-gone { reason: 'killed', exitCode: 15 }
+3/28/2026, 1:10:18 AM GMT+8 0: 
+
+----------------------------------------------
+3/28/2026, 1:10:18 AM GMT+8 1: Discord starting: {"releaseChannel":"stable","version":"0.0.130"}, modulepath: /home/feign/.config/discord/0.0.130/modules
+3/28/2026, 1:10:18 AM GMT+8 2: ✅ webContents.created web1 ""
+3/28/2026, 1:10:18 AM GMT+8 3: ✅ window.created win1 "discord"
+3/28/2026, 1:10:18 AM GMT+8 4: ✅ webContents.did-finish-load web1
+3/28/2026, 1:10:19 AM GMT+8 5: ✅ webContents.created web2 ""
+3/28/2026, 1:10:19 AM GMT+8 6: ✅ window.created win2 "Discord"
+3/28/2026, 1:10:20 AM GMT+8 7: ✅ webContents.did-finish-load web2
+3/28/2026, 1:10:20 AM GMT+8 8: window.close win1
+3/28/2026, 1:10:20 AM GMT+8 9: webContents.destroyed web1
+3/28/2026, 1:10:20 AM GMT+8 10: window.closed win1
+3/28/2026, 1:12:55 AM GMT+8 11: window.close win2

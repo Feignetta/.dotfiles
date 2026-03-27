@@ -1,0 +1,10 @@
+[Libinput][1008][1426][HP, Inc HyperX SoloCast Consumer Control]
+Enabled=true
+ScrollFactor=0.75
+
+[Libinput][5426][138][Razer Razer Viper Mini]
+PointerAcceleration=0.400
+PointerAccelerationProfile=1
+
+[Libinput][7511][64096][2.4G Wireless Device]
+PointerAccelerationProfile=1
